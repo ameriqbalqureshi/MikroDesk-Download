@@ -4,6 +4,8 @@ A small desktop assistant for Windows and Mac: calculator, notes, tasks, diary, 
 
 ### [Download MikroDesk](https://github.com/ameriqbalqureshi/MikroDesk-Download/releases/latest)
 
+Free to use, at home and at work. Please share the link to this page, not the files.
+
 <img src="screenshot.png" width="330" alt="The MikroDesk window with a command box and a list of its tools">
 
 ## Which file do I need?
